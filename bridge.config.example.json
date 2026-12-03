@@ -1,0 +1,30 @@
+{
+  "host": "127.0.0.1",
+  "port": 8766,
+  "max_results": 12,
+  "max_file_kb": 512,
+  "allowed_origins": [
+    "http://127.0.0.1:8765",
+    "http://localhost:8765"
+  ],
+  "sources": [
+    {
+      "id": "local-notes",
+      "label": "本地知识库",
+      "root": "./knowledge",
+      "include": ["*.md"],
+      "exclude": [
+        ".obsidian/**",
+        "9-封存归档/**",
+        "**/*凭据*",
+        "**/*密码*",
+        "**/*口令*",
+        "**/*token*",
+        "**/*secret*",
+        "**/*APIKey*",
+        "**/*AppSecret*",
+        "**/MEMORY.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>史研流 · 历史教学研究工作流原型</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">史</div>
+        <div class="brand-text">
+          <div class="brand-title">史研流</div>
+          <div class="brand-sub">History Research Workflow</div>
+        </div>
+      </div>
+      <nav class="nav" id="mainNav" aria-label="主导航"></nav>
+      <div class="sidebar-foot">
+        <div class="storage-note"><span class="storage-dot"></span>本地原型 · 自动保存</div>
+        <div class="storage-note">数据仅保存在当前浏览器</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="topbar-title">历史教学研究工作台</div>
+          <div class="topbar-crumb" id="topbarCrumb">工作台</div>
+        </div>
+        <div class="topbar-actions">
+          <div class="global-search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="globalSearch" type="search" placeholder="搜索项目、资料、问题、任务…" autocomplete="off">
+            <div id="searchPanel" class="search-panel" hidden></div>
+          </div>
+          <button class="btn" id="exportBtn" type="button"><span>导出数据</span></button>
+        </div>
+      </header>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+
+  <div id="drawerRoot"></div>
+  <div id="modalRoot"></div>
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="integration.config.js"></script>
+  <script src="deeptutor.js"></script>
+  <script src="tutor.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

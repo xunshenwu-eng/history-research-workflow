@@ -1,0 +1,23 @@
+# Local configuration and private notes
+bridge.config.local.json
+knowledge/*
+!knowledge/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node / build output
+node_modules/
+dist/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
