@@ -26,6 +26,13 @@
 | 教学方案转化 | 阶段结论、教材位置、学情、评价要求 | 教案、任务单、量规、命题草案 | 教学设计师、项目负责人 | 方案可用性评审 |
 | 成果评审与迭代 | 教学方案、课堂记录、学生反馈、评审意见 | 评审记录、修订版本、结题材料 | 教研员、项目负责人、教学设计师 | 成果结题评审 |
 
+## 克隆项目
+
+```bash
+git clone https://github.com/xunshenwu-eng/history-research-workflow.git
+cd history-research-workflow
+```
+
 ## 快速开始
 
 ### 仅运行核心工作流
